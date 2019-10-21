@@ -60,7 +60,7 @@ causing a lack of time on already poor internet functions. For example, many mod
 
 The basic homage would feature two or three buttons: submit a document, go to directory, and another that can give them the more dynamic website. The dynamic website option can also be included in the directory that when a user goes through their can search for documents. Our front end developers will concentrate on using HTML, CSS, and Angular for this part of the project. An early example of what the homepage may look like is seen below:
 
-<img src="/hompageupload.jpeg">
+<img src="https://github.com/Morssel/CS_478_SemesterProject/blob/master/hompageupload.jpeg">
 
 *Figure 2: Proposed homepage for users*
 
