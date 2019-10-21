@@ -35,7 +35,7 @@ user will either submit a document that they wish to upload to our server or can
 
 As the document is uploaded to our webserver, our code will format the document, parsing out the images and collecting the raw text we want for displaying. The goal right now is to grab the text we want to display and remove the images (for the time being, we have also discussed of having a link added to access a separate page for the figure). We would expect our audience to use mobile devices than a computer for reading especially users out in the field who may need access to a manual. The document will then be on display using basic HTML and formatted correctly to where anyone who reads the corresponding document won't suffer unflattering paragraph format. A following diagram below explains our concept:
 
-<img src="/BDDT.png">
+<img src="https://github.com/Morssel/CS_478_SemesterProject/blob/master/BDDT.png">
 
 *Figure 1: Lucidchart Diagram of the BDDT*
 
