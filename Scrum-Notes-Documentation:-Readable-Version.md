@@ -1,0 +1,27 @@
+This section will host the notes from our SCRUM meetings that will look cleaned up and more readable to a user wanting to know the progression of our project. The notes will be included in the final project report at the end for our Book and Document Distribution Tool (BDDT). Joseph has also provided a lucidchart diagram that explains how BDDT should operate before adding in our code.
+
+
+<h1>September 3, 2019</h1>
+
+Our team has come to agreement on what project we would like to develop. Joseph has introduced an idea of taking certain kinds of documents that can be parsed out and displayed on a neat format. The use of this tool is to help users who live in rural or areas with poor Internet reception. The user will be able to upload their document, and the code should be able to parse out all the text and remove any images of the files. Then the parsed document will be stored in our database that will be available for the public to view in the directory. 
+
+<h3>Front end implementation</h3>
+At this time, our front end developers will be working in HTML/CSS with the possibility of moving into Angular.
+
+<h3>Back end implementation</h3>
+At the time of this writing, we will be looking at using Python and/or Tesseract to handle the parsing script.
+
+<h3>Implementation Questions</h3>
+
+Once we agreed with Joseph's idea, we had a multiple amount of quesitons to figure out as we started or analysis phase.
+
+The first question we came to was what will we use as a sort of database? We have an advantage that all we are storing are documents, which will not require a large amount of storage for hosting. One solution we proposed was to keep the documents stored on a raspberry pi server.
+
+Our next question came to be how long did we want this website to be available for? Do we want this website to exist after the current semester? This would be a great example to keep on our resumes.
+
+The most difficult question we figured would be how would we call the computation? Joseph has knowledge on using AWS Lambda function. If we decide to implement AWS Lambda and it can call the parsing script successfully, we would not have to worry about the function going down for maintenance.
+
+We now asked about where would we like to host our website? One suggesstion made by Hans was using github gh-pages using Jekyll. Another was hosting the website on Amazon's S3 buckets. Since the website is for education purposes, we may acquire a student account where we would not have to put up any financial costs.  
+
+
+
