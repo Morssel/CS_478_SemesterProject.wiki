@@ -1,0 +1,5 @@
+- Begin design on index/site.master page
+- Design upload page
+- Begin design on directory page
+- About section
+- Documentation/FAQ page
