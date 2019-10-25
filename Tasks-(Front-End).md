@@ -3,3 +3,6 @@
 - Begin design on directory page (in progress)
 - About section
 - Documentation/FAQ page
+- (Stretch Goal): Clean up for the final design
+- (Stretch Goal): Make another design for users with better Internet
+- (Stretch Goal): Possible search function on directory?
