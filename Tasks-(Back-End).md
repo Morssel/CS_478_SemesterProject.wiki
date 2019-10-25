@@ -1,0 +1,7 @@
+- <del>AWS POST research</del>
+- <del>Research File Upload</del>
+- Backwards compatibility for users with out-of-date OS
+- <del>Parsing research</del>
+- <del>Parsing implementation</del>
+- Formatting research
+- Formatting implementation
