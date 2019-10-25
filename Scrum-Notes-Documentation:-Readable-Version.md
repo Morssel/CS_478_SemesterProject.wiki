@@ -1,4 +1,4 @@
-This section will host the notes from our SCRUM meetings that will look cleaned up and more readable to a user wanting to know the progression of our project. The notes will be included in the final project report at the end for our Book and Document Distribution Tool (BDDT). Joseph has also provided a lucidchart diagram that explains how BDDT should operate before adding in our code.
+This section will host the notes from our SCRUM meetings that will look cleaned up and more readable to a user wanting to know the progression of our project. The notes will be included in the final project report at the end for our Book and Document Distribution Tool (BDDT). Joseph has also provided a lucid chart diagram that explains how BDDT should operate before adding in our code.
 
 
 <h1>September 3, 2019</h1>
@@ -13,7 +13,7 @@ At the time of this writing, we will be looking at using Python and/or Tesseract
 
 <h3>Implementation Questions</h3>
 
-Once we agreed with Joseph's idea, we had a multiple amount of quesitons to figure out as we started or analysis phase.
+Once we agreed with Joseph's idea, we had a multiple amount of questions to figure out as we started or analysis phase.
 
 The first question we came to was what will we use as a sort of database? We have an advantage that all we are storing are documents, which will not require a large amount of storage for hosting. One solution we proposed was to keep the documents stored on a raspberry pi server.
 
@@ -21,7 +21,13 @@ Our next question came to be how long did we want this website to be available f
 
 The most difficult question we figured would be how would we call the computation? Joseph has knowledge on using AWS Lambda function. If we decide to implement AWS Lambda and it can call the parsing script successfully, we would not have to worry about the function going down for maintenance.
 
-We now asked about where would we like to host our website? One suggesstion made by Hans was using github gh-pages using Jekyll. Another was hosting the website on Amazon's S3 buckets. Since the website is for education purposes, we may acquire a student account where we would not have to put up any financial costs.  
+We now asked about where would we like to host our website? One suggestion made by Hans was using GitHub gh-pages using Jekyll. Another was hosting the website on Amazon's S3 buckets. Since the website is for education purposes, we may acquire a student account where we would not have to put up any financial costs.  
+
+<h1>September 6, 2019</h1>
+Because our website will be lightweight, the end goal on the front end will be having a basic layout. The basic layout may take for of WordPress, but with out own custom css. Jace and Kaitlyn will have the challenge of creating a css style that is easy to implement but not appearing like a website from the early 90's. Because of this, we may be avoiding using images or icons that can cause the site to load slowly on poor Internet connections.
+
+With constant uploads, we will want a page that can serve as a directory.  
+
 
 
 
