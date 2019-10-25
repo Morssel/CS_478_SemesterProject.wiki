@@ -1,5 +1,5 @@
-- Begin design on index/site.master page
-- Design upload page
-- Begin design on directory page
+- Begin design on index/site.master page (in progress)
+- <del>Design upload page</del>
+- Begin design on directory page (in progress)
 - About section
 - Documentation/FAQ page
