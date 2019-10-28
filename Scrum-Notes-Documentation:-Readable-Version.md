@@ -26,7 +26,11 @@ We now asked about where would we like to host our website? One suggestion made 
 <h1>September 6, 2019</h1>
 Because our website will be lightweight, the end goal on the front end will be having a basic layout. The basic layout may take for of WordPress, but with out own custom css. Jace and Kaitlyn will have the challenge of creating a css style that is easy to implement but not appearing like a website from the early 90's. Because of this, we may be avoiding using images or icons that can cause the site to load slowly on poor Internet connections.
 <br>
-With constant uploads, we will want a page that can serve as a directory.  
+With constant uploads, we will want a page that can serve as a directory. The page in the directory could possibly list our most recent PDFs that have been uploaded. These uploads can also have sections or tags based on education, manual, literature, or any kind of genre we believe will be added in. 
+<br>
+The team has also been discussing at length about having two different versions of our site. Obviously, we ant one that has just the basics for our consumers to use on poor internet connections. The other, more dynamic version of the site, we could make available with a link at the top of the page for users wanting a more aesthetically pleasing experience. 
+<br> 
+One last note regarding how we want to present our PowerPoint. We have it summarized as the following: Summary, How BDDT Works, Front End, Back End, Documentation, Roadblocks, and FAQ. This should cover everything we need for the presentation since we are still in the concept phase. Each team will be using their preferred development environment but  have their branches assigned to the GitHub page.  
 
 
 
