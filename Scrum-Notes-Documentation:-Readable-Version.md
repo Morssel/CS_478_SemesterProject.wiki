@@ -35,6 +35,14 @@ The team has also been discussing at length about having two different versions 
 
 One last note regarding how we want to present our PowerPoint. We have it summarized as the following: Summary, How BDDT Works, Front End, Back End, Documentation, Roadblocks, and FAQ. This should cover everything we need for the presentation since we are still in the concept phase. Each team will be using their preferred development environment but  have their branches assigned to the GitHub page.  
 
+<h1>September 16, 2019<h1>
+We're now focusing on how we want our user stories to develop and reflect our code design. We have a list of a general audience this will be targeted to. The list is as follows:
+- Educators
+- Students
+- Professionals in a poor internet field
 
+This list will build as we gradually develop our code design. 
 
+As we start to analyze what we would like to start incorporating into the backend, we still need to develop how to read the PDF. We considered using Tesseract OCR to be able to read and scan PDFs to. Our architecture issue may been string or depending on a common/global variables. This may result in a "hand off" or fetch location when pressing the upload button. 
 
+Another problem concerning the team is the code could save the original file uploaded and not output correctly. This also corresponds into a storage problem. The solution we have been looking at is using the AWS Lambda function to take care of this. 
