@@ -35,7 +35,7 @@ The team has also been discussing at length about having two different versions 
 
 One last note regarding how we want to present our PowerPoint. We have it summarized as the following: Summary, How BDDT Works, Front End, Back End, Documentation, Roadblocks, and FAQ. This should cover everything we need for the presentation since we are still in the concept phase. Each team will be using their preferred development environment but  have their branches assigned to the GitHub page.  
 
-<h1>September 16, 2019<h1>
+<h1>September 16, 2019</h1>
 We're now focusing on how we want our user stories to develop and reflect our code design. We have a list of a general audience this will be targeted to. The list is as follows:
 - Educators
 - Students
@@ -46,3 +46,10 @@ This list will build as we gradually develop our code design.
 As we start to analyze what we would like to start incorporating into the backend, we still need to develop how to read the PDF. We considered using Tesseract OCR to be able to read and scan PDFs to. Our architecture issue may been string or depending on a common/global variables. This may result in a "hand off" or fetch location when pressing the upload button. 
 
 Another problem concerning the team is the code could save the original file uploaded and not output correctly. This also corresponds into a storage problem. The solution we have been looking at is using the AWS Lambda function to take care of this. 
+
+<h1>September 18, 2019</h1>
+Our code is going to reflect as clear on our user stories as possible. Once we started going thorugh and making a DFD lucid chart of what we suspect the code implementation should be, we found a better idea and clarity regarding our backed implementation. This also brought up the question of will we allow different file formats to be uploaded. For example, are we only going to allow .docx files to be uploaded or can we handle multiple file extensions? This will be down the line, along with the question of do we need to establish SFTP or a protocol on file transfers?
+
+For file uploading, do we need to have just an upload button or can we allow a user space to drag and drop the file in? In this case of drag and drop, is anything else needed for the implementation?
+
+ 
