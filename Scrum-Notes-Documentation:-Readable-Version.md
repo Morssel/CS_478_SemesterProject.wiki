@@ -53,7 +53,32 @@ Our code is going to reflect as clear on our user stories as possible. Once we s
 
 For file uploading, do we need to have just an upload button or can we allow a user space to drag and drop the file in? In this case of drag and drop, is anything else needed for the implementation?
 
+<h1>October 14, 2019</h1>
+
+A demo of our site is currently being hosted on Amazon's S3 bucket for testing. This is only for the home page and upload page. Currently, the upload page is only ecstatic, though we have the parser that will be behind the button ready to go.
+
+We learned that Jace had to use html/css for the styling of the page versus trying to use Angular. Using the code in agular was causing more problems than what it was worth. In this case, it would just be easier to use html/css.
+
+The parsing script that was developed by Al using Python is complete. Al demonstrated to us how it works by taking the first chapter from our textbook for Software Development. 
+
+We have found a possible problem with    
+
+
 <h1>October 16, 2019</h1>
+
+We acknowledged that we are confident that our first demo coming up next Friday should be a success. What we have working is the following;
+
+- Jace's home page works and we have the file upload page
+- Al's parser is working correctly off of his machine.
+- Beginning the design on the directory page.
+
+In short, we have a beginning and end and now we are coming to the process. In the middle, we are still dreaming of how the link the directory to everything on the site. 
+
+The parser that Al has developed stores the html , generates an html file, and what will be sent back is an html file to the user. What we have found is that different file formats will have a different default parse. The formatting, for the time being, is not ideal but is at least consistent. In the next phase, we will see how to parse can center the text and choose a legible font. 
+
+As a stylist choice, we may also add a border around the page. This can help with user eye strain and we can keep their attention focused on the information.
+
+
 
 <h1>October 18, 2019</h1>
 
