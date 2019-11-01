@@ -53,4 +53,33 @@ Our code is going to reflect as clear on our user stories as possible. Once we s
 
 For file uploading, do we need to have just an upload button or can we allow a user space to drag and drop the file in? In this case of drag and drop, is anything else needed for the implementation?
 
+<h1>October 16, 2019</h1>
+
+<h1>October 18, 2019</h1>
+
+A rather short meeting regarding everybody in the group today. From this point, we will begin trying to merge our back end code with the front end as well.
+
+Our first test is to get Jace's index file to work with Al's parser. When a user clicks the button to upload the document, we should be able to have the output of our desired format.
+
+Joseph on his end will begin working on the labda side to put Al's parser in so that it runs each time its operated on a different user. 
+
+Katelyn is designing the directory and will possibly be ready for the second demo. Questions for her side will come up after our presentation.
+
+Hans will begin the heavier portion of documentation. This includes putting everything together for the wiki and report, transcribing the notes into readability for all users, and documenting both the front and back end code. 
+
+<h1>October 30, 2019</h1>
+
+After our first meeting regarding our demo, we now have possibly our first roadblock that we may be running into with the database. there are also questions that we must think about how we want to approach finishing the front end side.
+
+The homepage will probably go thorugh its first revision once we have some time to dedicate on the front end side of things. We will add some elements to the homepage that can be more aquatinted with mobile users. We may put in place the hamburger option that will let the user go back to directory, uploads, and documentation section of the site.
+
+Another question we have asked is can we make SQL compatible with Amazon's S3 bucket? Al and Hans both agree that there has to be some research or documentation on how to implement with an SQL database correctly. It just seems to prepostorus to not have been done before. This also lead us to the question of do we want to keep an SQL database at all or use a different method?
+
+For users wanting a secure access or keeping the doucment private, Al raised a point of how would we keep track of the users who would want to see the pdf? Users technically are there based on the shared link. We don't want to have users in the sense of having accounts and logins/passwords> instead, the link would take the users into the pdf that will not show up in the database. Otherwise, we would have to keep the docuemtns available to all who visit the site. This also raises the quesiton of do we want to offer a private or secure document setting? We still may add characters on the link, but may expand it to twelve characters with mixed characters. This at least gives the users a sense of security withouth going through the hassle of creating login and registering for the website.
+
+For searching the directory, how do we want to limit the scope of the user? We had thought about giving them a multitude of options when it came to searching the direcotry. We now may only give them a search based on document only. We could give them a textox to enter the name of the document. The only drawback is if we use and SQL database, they may have to enter the name of the document exactly as it should be. SO in other words, one accidental misspell could have them not locating the document.
+
+With the users being whoever knows the unique link, we leave the option for the users to police themselves on who knows and has access to the link instead of keeping it up on our end. For the time being, this can be used as our default option unless we have time to do something different. 
+
+
  
