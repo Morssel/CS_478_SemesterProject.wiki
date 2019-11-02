@@ -53,15 +53,39 @@ Our code is going to reflect as clear on our user stories as possible. Once we s
 
 For file uploading, do we need to have just an upload button or can we allow a user space to drag and drop the file in? In this case of drag and drop, is anything else needed for the implementation?
 
+<h1>September 30, 2019</h1>
+
+Now the team is coming to the question of finding a balance. Although the website is suppossed to look as simplistic as possible, at least for users on rural or poor connections, we still want to add some style. 
+
+<h1>October 2, 2019</h1>
+
+Hans has added the additional tasks to trello. This includes everything for documentation, front-end, and back-end. The beginning tasks have been added to start, with more coming through as the project progresses. 
+
+Kaitlyn has also begun work on the directory page. She has a mock representation of what we would like the directory to appear as. This may change over time, but it will help her get started on the design. 
+
+Jace currently has his first draft of the upload page on his github branch. The tema will look over the design and give our input on what's good and what can be changed. 
+
+Al from our knowledge has the parsing method figured out. Now we would just have to understand what we would like for formatting. This will go along with the stylesheet we want for the website.
+
+<h1>October 10, 2019</h1>
+
+We have learned today that our first demo that is suppossed to be for the class will be due in about two weeks. From what we gather, we assume that we just have to demop how far we have progressed. This may include front-end, back-end, and doucmentation purposes. 
+
+For the first part of the demo, we should have the home page and possibly the upload page. Hans has also asked to add a small documentation section on the website to help us with anyone wanting information about the website. 
+
+Jospeh is still in the process of figuring out how to trigger the lambda functions. We have some outside resources that may be able to point us in the right direction. Jospeh and Hans will be discussing this later today.
+
+Our next primary questions is for directory and filtering out results is how will we approach this? We also may have the consequence of handling copyright information. This may include having a moderator approve documents being uploaded.
+
 <h1>October 14, 2019</h1>
 
 A demo of our site is currently being hosted on Amazon's S3 bucket for testing. This is only for the home page and upload page. Currently, the upload page is only ecstatic, though we have the parser that will be behind the button ready to go.
 
-We learned that Jace had to use html/css for the styling of the page versus trying to use Angular. Using the code in agular was causing more problems than what it was worth. In this case, it would just be easier to use html/css.
+We learned that Jace had to use html/css for the styling of the page versus trying to use Angular. Using the code in angular was causing more problems than what it was worth. In this case, it would just be easier to use html/css.
 
-The parsing script that was developed by Al using Python is complete. Al demonstrated to us how it works by taking the first chapter from our textbook for Software Development. 
+The parsing script that was developed by Al using Python is complete. Al demonstrated to us how it works by taking the first chapter from our textbook for Software Development. The next step for this will be having the parsing script take in different file formats. 
 
-We have found a possible problem with    
+We have found a possible problem if we include javascript with the S3 bucket container. Depending on how the labda works, this may conflict with us trying to run any other scripts on our website. This might also lead us to having to host our site on a pi server instead of S3 bucket. Research on this is still in progress. 
 
 
 <h1>October 16, 2019</h1>
