@@ -53,9 +53,33 @@ Our code is going to reflect as clear on our user stories as possible. Once we s
 
 For file uploading, do we need to have just an upload button or can we allow a user space to drag and drop the file in? In this case of drag and drop, is anything else needed for the implementation?
 
+<h1> September 20, 2019</h1>
+
+For beginning our project, we would like to have a domain name, possbily resembling BDDT, but can be something else. We've come to an agreement to come up with a better name by next Friday. Now we will be laying down the documentation on what everybody has to cover, depending on the team that they choose. 
+
+<h1> September 23, 2019</h1>
+
+We are running into some authentication errors regarding AWS setup. We think we may have to make a student account for this project. Judging from what we have gathered, that should provide a problem or cost. This can also be used for a general security.
+
+The team has also begun working on the wireframe for what we would like on the front end. By Wednesday, we should start throwing something together for the user story. This goes also goes along with the story template we have for the front end and backend. 
+
+<h1> September 27, 2019</h1>
+
+After deliberation, Joseph has come to the conclusion that setting up Jira is becoming too much of a pain. So for our tasks and keeping them in track, we may end up using Trello. Joseph has responded that he will set up trello for its initial start. From what we have seen, Trello provides better tracking aspects we need. This will also lead to having an admin, which may either be Joseph or Hans since he is taking care of all the documentation. All ideas will be planned out as tasks.
+
+We also need to come up with a DFD and user story plotline that we can use to help us develop our code. This needs to be observed by everyone after the completion so that we can all get an agreement on what needs to be designed. Hans will be working on this and sending the link for everyone to comment and change on. 
+
 <h1>September 30, 2019</h1>
 
-Now the team is coming to the question of finding a balance. Although the website is suppossed to look as simplistic as possible, at least for users on rural or poor connections, we still want to add some style. 
+Now the team is coming to the question of finding a balance. Although the website is suppossed to look as simplistic as possible, at least for users on rural or poor connections, we still want to add some style. We may want to choose a font that we find readable with the css instead of letting the user choose. 
+
+From our understanding, the backend python script will also grab the text, while the front end will choose how to display the text. We just have to connect the pattern when we finally bring the two together.
+
+For documentation purposes, Jospeh set up Trello in the previous meeting. This was a good suggesstion so that everyone will be able to keep track of what they are to be doing. Hans is also using this to his side in combination with github. This is to provide an extra security measure so we don't forget what tasks we would have to finish. Hans will make sure each area is up to date. 
+
+At the end of our meeting today, we have also discussed for how we want out pages to look. This includes both the view, upload, and checking recent documents that have been uploaded. The style again may change but we've agrreed on what we think will be important from the user's perspective.
+
+We may also have to make the website backwards compatible on different OS. This is in part that users may be on expired or out-of-date Windows operating systems.
 
 <h1>October 2, 2019</h1>
 
