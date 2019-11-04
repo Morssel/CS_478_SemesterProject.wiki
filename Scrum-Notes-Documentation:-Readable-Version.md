@@ -154,5 +154,13 @@ For searching the directory, how do we want to limit the scope of the user? We h
 
 With the users being whoever knows the unique link, we leave the option for the users to police themselves on who knows and has access to the link instead of keeping it up on our end. For the time being, this can be used as our default option unless we have time to do something different. 
 
+<h1>November 1, 2019</h1>
 
+Our group had a lengthy discussion today about the next roadblock up ahead. As Al explained, if we are going to want users to access the public directory while looking for a private document, we would have to go the way of creating a registration access, complete with login ids and passwords for users wanting to access the site. At minimum, this would have us working with four databases: one for public documents, private documents, user ids, and passwords. Although commendable, in our time frame we do not believe this will be possible. 
+
+To make up for a security measure, if a user is wanting to make their documents private, we give them an option and a link for where their pdf is located with a mix of character strings. The url link will act as the user and the random character string will be there password. This will let the users decide on who has access to the information instead of just storing it in the public directory. We may have the default option being private, where the user is given a checkbox on if they want to make their information public. If that is the case, then it will be added to the public directory where anybody can search for it. 
+
+For the public documents, we will also let the user fill in the categories for what this kind of document is. This includes author, title, genre, and other tags. All this information we can then put into categories that allow the user to list or search by any way they prefer. 
+
+What we have to understand is if we put in an SQL database, how can we have this working with the AWS Lambda? There is some research we have begun looking at, which we are still testing if the research will work. Once we are past this hurdle, we should be able to add extra components on to the website.
  
