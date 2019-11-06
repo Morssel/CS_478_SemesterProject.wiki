@@ -163,4 +163,17 @@ To make up for a security measure, if a user is wanting to make their documents 
 For the public documents, we will also let the user fill in the categories for what this kind of document is. This includes author, title, genre, and other tags. All this information we can then put into categories that allow the user to list or search by any way they prefer. 
 
 What we have to understand is if we put in an SQL database, how can we have this working with the AWS Lambda? There is some research we have begun looking at, which we are still testing if the research will work. Once we are past this hurdle, we should be able to add extra components on to the website.
+
+<h1>November 4th, 2019</h1>
+
+We discovered that we may have a solution for the SQL database by using AWS Relational Database Tables, which is RDS for short. We know it can hold the capabilities for mySQL which is what Kaitlyn is experimenting with at the moment. Hans has found some documentation and tutorials linking on how to keep the database up to date. 
+
+On front end, Jace will be adding in a hamburger menu for easier access on mobile devices, therby making it easier on end users to navigate theough the menu. 
+
+<h1>November 6th, 2019</h1>
+Kaitlyn has done some cleanup on the database end for the directory. She is clearing out the private filters and adding in the drop down menu for searching. We had some miscommunication, where Hans believed all the documents would be displayed on the directory page, categorized by upload date or author. Hans produced a diagram that he thought would be the end result, with Kaitlyn adding in her perspective. We think we know how the directory will link up and how the directory would be displayed. 
+
+Jace is working on the hamburger menu, and is stuck on the format on how he would like to add in his design. Hans has suggessted some code he's done before that can make the format look more correct instead of lingering in an absent space. 
+
+Al has also put his input on how the database will be called be specific wildcards. RDS does have soemthing about it, where we need to look more into it. 
  
