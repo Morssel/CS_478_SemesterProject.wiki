@@ -158,7 +158,7 @@ With the users being whoever knows the unique link, we leave the option for the 
 
 Our group had a lengthy discussion today about the next roadblock up ahead. As Al explained, if we are going to want users to access the public directory while looking for a private document, we would have to go the way of creating a registration access, complete with login ids and passwords for users wanting to access the site. At minimum, this would have us working with four databases: one for public documents, private documents, user ids, and passwords. Although commendable, in our time frame we do not believe this will be possible. 
 
-To make up for a security measure, if a user is wanting to make their documents private, we give them an option and a link for where their pdf is located with a mix of character strings. The url link will act as the user and the random character string will be there password. This will let the users decide on who has access to the information instead of just storing it in the public directory. We may have the default option being private, where the user is given a checkbox on if they want to make their information public. If that is the case, then it will be added to the public directory where anybody can search for it. 
+To make up for a security measure, if a user is wanting to make their documents private, we give them an option and a link for where their PDF is located with a mix of character strings. The URL link will act as the user and the random character string will be there password. This will let the users decide on who has access to the information instead of just storing it in the public directory. We may have the default option being private, where the user is given a checkbox on if they want to make their information public. If that is the case, then it will be added to the public directory where anybody can search for it. 
 
 For the public documents, we will also let the user fill in the categories for what this kind of document is. This includes author, title, genre, and other tags. All this information we can then put into categories that allow the user to list or search by any way they prefer. 
 
@@ -166,14 +166,49 @@ What we have to understand is if we put in an SQL database, how can we have this
 
 <h1>November 4th, 2019</h1>
 
-We discovered that we may have a solution for the SQL database by using AWS Relational Database Tables, which is RDS for short. We know it can hold the capabilities for mySQL which is what Kaitlyn is experimenting with at the moment. Hans has found some documentation and tutorials linking on how to keep the database up to date. 
+We discovered that we may have a solution for the SQL database by using AWS Relational Database Tables, which is RDS for short. We know it can hold the capabilities for MySQL which is what Kaitlyn is experimenting with at the moment. Hans has found some documentation and tutorials linking on how to keep the database up to date. 
 
-On front end, Jace will be adding in a hamburger menu for easier access on mobile devices, therby making it easier on end users to navigate theough the menu. 
+On front end, Jace will be adding in a hamburger menu for easier access on mobile devices, thereby making it easier on end users to navigate through the menu. 
 
 <h1>November 6th, 2019</h1>
 Kaitlyn has done some cleanup on the database end for the directory. She is clearing out the private filters and adding in the drop down menu for searching. We had some miscommunication, where Hans believed all the documents would be displayed on the directory page, categorized by upload date or author. Hans produced a diagram that he thought would be the end result, with Kaitlyn adding in her perspective. We think we know how the directory will link up and how the directory would be displayed. 
 
-Jace is working on the hamburger menu, and is stuck on the format on how he would like to add in his design. Hans has suggessted some code he's done before that can make the format look more correct instead of lingering in an absent space. 
+Jace is working on the hamburger menu, and is stuck on the format on how he would like to add in his design. Hans has suggested some code he's done before that can make the format look more correct instead of lingering in an absent space. 
 
-Al has also put his input on how the database will be called be specific wildcards. RDS does have soemthing about it, where we need to look more into it. 
- 
+Al has also put his input on how the database will be called be specific wildcards. RDS does have something about it, where we need to look more into it. 
+
+<h1>November 8th, 2019</h1>
+At this point, we now have two weeks before our second demo. Hans has begun rebuilding the database that Kaitlyn did in asp.net. He is not exactly sure if the database can just be added into the S3 bucket and can be found with a connection from there or if he will have to rebuild the database from scratch on his computer. 
+
+Joseph is also having problems with Flask and the S3 bucket. From his report, he has spent close to about 8 hours trying to discover what the problem is on AWS. One of the common occurrences both him and Hans have been running into have been permission errors. Even if only one policy is being used, it assumes that other permissions must be set in the S3 bucket or container. Until then, from Al's parser we know it is working but can only be done on local host.
+
+Al has suggested some milestones we should set as the deadline for the second demo draws near. By 11/15 find someway to connect the database from S3. By 11/18 We also take the merge from Jace's front end development and Al's backend code. By 11/18 as well we need to see if we can get everything hosted on AWS or not.
+
+<h1>November 11, 2019</h1>
+Over the weekend, Hans took on the task of rebuilding Kaitlin's database to see if anything needed to be added for connectivity. As Hans rebuilt the database, he added a couple of features as well for testing purposes. On his first creation, he was able to connect to AWS using the relational database server (RDS) of the testing database.  Although the connection was successful, he also fell into permission errors. Even setting up one solely for the database still caused forbidden errors for anyone trying to access the website. He concluded this may be in part of AWS security measure of a database. Joseph has also done some look into it, but is still figuring out the flask errors associated with uploading the parsed document.
+
+Al has begun another portion of the project that we think will be neat for a user. He has started wondering how a person can search within a text document trying to find certain keywords. This may require him building a different database than we used previously. 
+
+<h1>November 13, 2019</h1>
+On the development side for appearance, the team has asked Jace to go through a couple of revisions on the file upload and home page. This is where we want to have a simple static but pleasant appearance on the website. This will include new features for the buttons and give the homepage an uplift. This is also to correspond with Al's backed code when a user wants to look at the directory. 
+
+Hans after testing Kaitlyn's original database and his could still not get past the errors that he has been running into so often. Due to the time constraints, the group has decided that we may just have to build off of localhost. Incorporating both functionality of asp.net, flask, and searching has just made it more aggravating to achieve with all the other layers thrown on.
+
+Al is continuing his research on searching within the database or a document. He believes it will be using Apache Solr.
+
+<h1>November 15, 2019</h1>
+
+Jace has finished his changes on what was asked for the upload page as well as for the homepage. Some of the changes are to correspond with Al's backend code. The new buttons look better and add an uplift to the homepage. This is also for testing on localhost purposes and goes with Al' backend code. 
+
+Joseph is making more progress on his roadblock. He's beginning to see a pattern with his problems and some of the naming conventions with using flask. He's knocking away some of the roadblocks, but from his perspectives its just taking a bit more time that he anticipated. He's getting some outside perspective to see if there is anything he is missing. 
+
+<h1>November 18, 2019</h1>
+
+Al has finished his merging code with Jace's upload page. Jace has added a new button over the old buttons since you cannot change the template of the buttons that specify with uploading a document. This was something the team did not know about and became a quirky fact for us. When the user clicks the upload button, the document gets parsed and is routed to a directory to serve for the parsed document. In addition, the new parsed document gets a unique URL link that will act as the username and password for anyone who knows the link. It's too unique for others to memorize unless the acquire the link if it was shared. 
+
+Joseph made a breakthrough with the document and can get the parsed document to move into the S3 bucket. He has made the suggestion that we might make the S3 bucket public and anyone could go though there to find there text document. We could put an html wrapper around the S3 bucket and pretty up the areas around it.
+
+<h1>November 20, 2019</h1>
+Al was able to integrate the Solr searching for both the documents in the directory and inside the documents. This required using two new search boxes depending on how the user wanted to search. 
+
+Joseph can officially send the parsed files into the directory of our S3 bucket. Users can now find the parsed document on our local host testing computer. We are also going to include how much space is condensed when the user is only given the text. On slow internet connections, its a great time saver as we expected.  
